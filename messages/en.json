@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "title": "COVIDTRACK",
+    "subtitle": "Global Analytics",
+    "dashboard": "Dashboard",
+    "logout": "Sign out"
+  },
+  "login": {
+    "badge": "PANDEMIC ANALYTICS PLATFORM",
+    "title": "CovidTrack",
+    "subtitle": "Access real-time global COVID-19 data and insights",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "analyst@covidtrack.io",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••••",
+    "button": "Access Dashboard",
+    "hint": "Demo: enter any credentials to continue"
+  },
+  "dashboard": {
+    "title": "Global Overview",
+    "subtitle": "Real-time pandemic statistics • Updated continuously",
+    "lastUpdated": "Last synced",
+    "loading": "Loading data...",
+    "error": "Failed to load. Please retry.",
+    "retry": "Retry"
+  },
+  "stats": {
+    "totalCases": "Total Cases",
+    "totalDeaths": "Total Deaths",
+    "recovered": "Recovered",
+    "active": "Active Cases",
+    "critical": "Critical",
+    "tests": "Total Tests",
+    "countries": "Countries Affected",
+    "todayCases": "New Today",
+    "todayDeaths": "Deaths Today",
+    "population": "World Population"
+  },
+  "charts": {
+    "historicalTitle": "Pandemic Timeline",
+    "historicalSubtitle": "Cumulative global cases over time",
+    "vaccineTitle": "Vaccine Coverage",
+    "vaccineSubtitle": "Top 15 countries by doses administered",
+    "cases": "Cases",
+    "deaths": "Deaths",
+    "recovered": "Recovered",
+    "doses": "Doses"
+  },
+  "locale": {
+    "en": "English",
+    "fr": "Français"
+  }
+}

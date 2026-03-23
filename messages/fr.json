@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "title": "COVIDTRACK",
+    "subtitle": "Analyse Mondiale",
+    "dashboard": "Tableau de bord",
+    "logout": "Déconnexion"
+  },
+  "login": {
+    "badge": "PLATEFORME D'ANALYSE PANDÉMIQUE",
+    "title": "CovidTrack",
+    "subtitle": "Accédez aux données mondiales COVID-19 en temps réel",
+    "emailLabel": "Adresse e-mail",
+    "emailPlaceholder": "analyste@covidtrack.io",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "••••••••••",
+    "button": "Accéder au Tableau de Bord",
+    "hint": "Démo : entrez n'importe quelles informations"
+  },
+  "dashboard": {
+    "title": "Vue Mondiale",
+    "subtitle": "Statistiques pandémiques en temps réel • Mise à jour continue",
+    "lastUpdated": "Dernière synchro",
+    "loading": "Chargement...",
+    "error": "Erreur de chargement.",
+    "retry": "Réessayer"
+  },
+  "stats": {
+    "totalCases": "Cas Totaux",
+    "totalDeaths": "Décès Totaux",
+    "recovered": "Guéris",
+    "active": "Cas Actifs",
+    "critical": "Critiques",
+    "tests": "Tests Totaux",
+    "countries": "Pays Affectés",
+    "todayCases": "Nouveaux Aujourd'hui",
+    "todayDeaths": "Décès Aujourd'hui",
+    "population": "Population Mondiale"
+  },
+  "charts": {
+    "historicalTitle": "Chronologie Pandémique",
+    "historicalSubtitle": "Cas mondiaux cumulatifs dans le temps",
+    "vaccineTitle": "Couverture Vaccinale",
+    "vaccineSubtitle": "Top 15 pays par doses administrées",
+    "cases": "Cas",
+    "deaths": "Décès",
+    "recovered": "Guéris",
+    "doses": "Doses"
+  },
+  "locale": {
+    "en": "English",
+    "fr": "Français"
+  }
+}
